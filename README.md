@@ -11,7 +11,7 @@ This project builds a data quality pipeline to assess the reliability of smart m
 
 ### 1. Data Quality Overview
 
-![Data Quality Overview](SMART-METER-DATA-QUALITY\image\data quality overview.png)
+![Data Quality Overview](image/data%20quality%20overview.png)
 
 Highlights:
 - Five data quality KPI metrics.
@@ -21,7 +21,7 @@ Highlights:
 
 ### 2. Energy Consumption Insights
 
-![Energy Consumption Insights](SMART-METER-DATA-QUALITY\image\energy consumption.png)
+![Energy Consumption Insights](image/energy%20consumption.png)
 
 Highlights:
 - Monthly electricity consumption trends.
